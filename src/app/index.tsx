@@ -6,7 +6,9 @@ const opciones = ['Piedra 🪨', 'Papel 📄', 'Tijera ✂️'];
 
 // ⚠️ NOTA: Si pruebas en un emulador Android usa 'http://10.0.2.2:3000'. 
 // Si pruebas en un teléfono físico por Wi-Fi, pon la IP local de tu PC (ej: 'http://192.168.1.15:3000')
-const SOCKET_URL = 'http://192.168.1.101:3000';
+//const SOCKET_URL = 'http://192.168.1.101:3000';
+const SOCKET_URL = 'https://mi-juego-servidor.onrender.com';
+
 
 export default function GameScreen() {
   const [modo, setModo] = useState<'menu' | 'maquina' | 'dosJugadores' | 'multijugador'>('menu');
